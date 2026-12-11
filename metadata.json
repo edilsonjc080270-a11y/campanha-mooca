@@ -1,0 +1,6 @@
+{
+  "name": "Mirante Jardins — Apartamentos Contemporâneos",
+  "description": "Apartamentos de 78 a 142 m² com 2 e 3 suítes nos Jardins, São Paulo. Conheça as plantas, diferenciais arquitetônicos e registre seu interesse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
